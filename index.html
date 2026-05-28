@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MCA Portfolio | Rohit Prakash</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="port.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Fixed Navbar with Hamburger -->
+    <nav id="navbar" class="fixed-nav">
+        <div class="nav-container">
+            <h1 class="logo">Portfolio</h1>
+            <!-- Desktop Links -->
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <!-- Hamburger Menu (Mobile) -->
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero - PROFESSIONAL SPLIT LAYOUT -->
+    <section id="home" class="hero-split">
+        <!-- LEFT SIDE: Professional Name + Social Icons -->
+        <div class="hero-left">
+            <div class="hero-name-wrapper">
+                <div class="hero-name shiny-title">Rohit Prakash</div>
+                <div class="hero-subtitle">Full Stack Developer</div>
+            </div>
+            <div class="hero-desc">
+                Patna, Bihar<br>
+                Awaiting final year MCA results.<br>
+                Completed Internship at Bireena Info Tech.
+            </div>
+            
+            <!-- SOCIAL ICONS -->
+            <div class="social-icons">
+                <a href="https://github.com/rohitprakash-bireena" class="social-icon" target="_blank" title="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/rohit-p-184998361/" class="social-icon" target="_blank" title="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a href="mailto:rohitprakash227@gmail.com" class="social-icon" title="Email">
+                    <i class="fas fa-envelope"></i>
+                </a>
+                <!-- <a href="https://wa.me/916207430223" class="social-icon" target="_blank" title="WhatsApp">
+                    <i class="fab fa-whatsapp"></i>
+                </a> -->
+            </div>
+            
+            <div class="quick-stats">
+                <div class="stat">
+                    <span class="stat-number">2+</span>
+                    <span>Projects</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">10+</span>
+                    <span>Skills</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">2026</span>
+                    <span>Graduate</span>
+                </div>
+            </div>
+        </div>
+        
+        <!-- RIGHT SIDE: Perfect Positioned Image -->
+        <div class="hero-right">
+            <div class="profile-container">
+                <img src="my_pic.jpg" alt="Rohit Prakash" class="profile-photo">
+                <div class="profile-ring"></div>
+                <div class="profile-glow"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title shiny-title">About Me</h2>
+            <div class="content-center">
+                <p>I am a passionate Full Stack Developer Intern currently awaiting my final year MCA results. I have hands-on experience in developing web applications and a strong understanding of programming languages. My passion for technology drives me to continuously learn and improve while contributing to real-world projects.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section projects-bg">
+        <div class="container">
+            <h2 class="section-title shiny-title">Experience</h2>
+            <div class="cards-grid" style="grid-template-columns: 1fr; max-width: 800px; margin: 0 auto;">
+                <div class="card">
+                    <div class="card-icon"><i class="fa-solid fa-briefcase"></i></div>
+                    <h3>Full-Stack Developer Intern</h3>
+                    <p style="color: #3b82f6; font-weight: 600; margin-bottom: 1.5rem;">Bireena Info Tech</p>
+                    <div style="text-align: left; font-size: 1.1rem; line-height: 1.8;">
+                        <ul style="list-style-type: disc; padding-left: 20px;">
+                            <li>Developed and managed web applications by writing clean code for both frontend interfaces and backend servers.</li>
+                            <li>Worked closely with the team to find and fix bugs, ensuring the applications run smoothly.</li>
+                            <li>Used GitHub to manage project files and collaborate easily with team members.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section">
+        <div class="container">
+            <h2 class="section-title shiny-title">Education</h2>
+            <div class="cards-grid">
+                <div class="card edu-card">
+                    <div class="card-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                    <h3>Master in Computer Applications (MCA)</h3>
+                    <p>Patliputra University<br>2024 - 2026</p>
+                </div>
+                <div class="card edu-card">
+                    <div class="card-icon"><i class="fa-solid fa-book-open"></i></div>
+                    <h3>Bachelor of Computer Applications (BCA)</h3>
+                    <p>Patliputra University<br>2020 - 2023</p>
+                </div>
+                <div class="card edu-card">
+                    <div class="card-icon"><i class="fa-solid fa-school"></i></div>
+                    <h3>Intermediate</h3>
+                    <p>B.D. College<br>2018 - 2020</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section projects-bg">
+        <div class="container">
+            <h2 class="section-title shiny-title">Technical Skills</h2>
+            <div class="cards-grid">
+                <div class="card skill-card">
+                    <div class="card-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                    <h3>Languages</h3>
+                    <div>C • C++ • Python • Java • JavaScript</div>
+                </div>
+                <div class="card skill-card">
+                    <div class="card-icon"><i class="fa-solid fa-globe"></i></div>
+                    <h3>Web & Frameworks</h3>
+                    <div>HTML & CSS • Node.js • Express.js</div>
+                </div>
+                <div class="card skill-card">
+                    <div class="card-icon"><i class="fa-solid fa-database"></i></div>
+                    <h3>Databases & Core</h3>
+                    <div>MySQL • MongoDB • Linux (OS)</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects & Certifications Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title shiny-title">Projects & Certifications</h2>
+            <div class="cards-grid">
+                <a href="#" class="card project-card">
+                    <h3>Aagaj Foundation</h3>
+                    <p>Developed a secure web platform for an NGO to manage user data with Razorpay payment gateway integration.</p>
+                    <div style="color: #3b82f6; margin-top: 1rem;">HTML • CSS • JS • Node.js • Express • MongoDB</div>
+                </a>
+                <a href="#" class="card project-card">
+                    <h3>Bireena Medico</h3>
+                    <p>Complete Pharmacy ERP System to handle operations, inventory, shelf tracking, and GST bills.</p>
+                    <div style="color: #3b82f6; margin-top: 1rem;">HTML • CSS • JS • Node.js • Express • MongoDB</div>
+                </a>
+                <div class="card project-card" style="text-align: left;">
+                    <h3 style="text-align: center;">Certifications</h3>
+                    <ul style="list-style-type: disc; padding-left: 20px; line-height: 1.8;">
+                        <li>Full-Stack Developer Internship - Bireena Info Tech</li>
+                        <li>Android App Development with Kotlin (2-Day Workshop) - Celesta'24 IIT Patna</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section projects-bg">
+        <div class="container">
+            <h2 class="section-title shiny-title">Let's Connect</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="info-item"><i class="fa-solid fa-location-dot"></i><span>Patna, Bihar</span></div>
+                    <div class="info-item"><i class="fa-solid fa-envelope"></i><span>rohitprakash227@gmail.com</span></div>
+                    <div class="info-item"><i class="fa-solid fa-phone"></i><span>+91-6207430223</span></div>
+                    <div class="info-item"><i class="fa-brands fa-linkedin-in"></i><span>LinkedIn: Rohit Prakash</span></div>
+                    <div class="info-item"><i class="fa-brands fa-github"></i><span>GitHub: rohitprakash-bireena</span></div>
+                </div>
+                <div class="contact-buttons">
+                    <a href="Rohit_Prakash_Resume1.pdf" class="btn-resume btn-large"><i class="fa-solid fa-file-arrow-down"></i><span>Download Resume</span></a>
+                    <a href="mailto:rohitprakash227@gmail.com" class="btn-contact btn-large"><i class="fa-solid fa-paper-plane"></i><span>Send Message</span></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p> Rohit Prakash | Full Stack Developer | Patna</p>
+    </footer>
+
+    <script src="port.js"></script>
+</body>
+</html>
